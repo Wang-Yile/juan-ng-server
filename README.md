@@ -53,7 +53,7 @@ SPDX-License-Identifier: CC-BY-SA-4.0
   - Uvicorn 0.33.0
   - 详见 requirements.txt
 - 无头浏览器
-  - Google Chrome 151.0.7922.137
+  - Google Chrome 153.0.8010.36
 
 尽管服务端保留对 Python 3.8 的支持，但推荐使用更新版本的 Python。在 Ubuntu 20 下，也可以通过 pyenv 等方式安装高版本 Python。
 

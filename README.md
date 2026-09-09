@@ -29,7 +29,6 @@ SPDX-License-Identifier: CC-BY-SA-4.0
 - [常见问题 Q\&A](#常见问题-qa)
 - [data.json 格式说明](#datajson-格式说明)
 - [配置项目说明](#配置项目说明)
-- [联系方式](#联系方式)
 
 ## 技术简介
 
@@ -322,7 +321,7 @@ curl http://127.0.0.1:6969/proxy -H "X-Target-URL: https://www.luogu.com.cn/prob
 
 JSON 文件会被 Python json5 解析器解析，支持注释。
 
-**注意**：必须保证所有用到的账号 UID/handle 只在 data.js 中出现一次。
+**注意**：必须保证所有用到的账号 UID/handle 只在 `data.json` 中出现一次。
 
 单个账号（`Account` 类型）用有如下字段的字典描述。其它平台的账号信息都会绑定到洛谷账号上显示。
 
@@ -366,7 +365,3 @@ JSON 文件会被 Python json5 解析器解析，支持注释。
 四、rate 章节
 
 - `ms_per_req` 两次请求间至少间隔的时间。单位为毫秒。默认为 `10000`，即 10 秒。请求频率过快会触发服务端返回 429。
-
-## 联系方式
-
-邮件：[bluewindde@163.com](mailto:bluewindde@163.com)

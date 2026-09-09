@@ -14,6 +14,8 @@ SPDX-License-Identifier: CC-BY-SA-4.0
 
 除非特殊需要且完全了解潜在风险，**不要把服务器暴露到公网！**
 
+**修改 `config/data.json` 后，请重新启动服务端以应用更改。**
+
 **本插件与洛谷、CodeForces 和 AtCoder 官方无任何关联。**
 
 **任何因用户修改或滥用所造成的损害，原作者概不负责。**
